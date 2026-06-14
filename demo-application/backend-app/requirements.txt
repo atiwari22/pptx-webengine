@@ -1,0 +1,4 @@
+-e ../../packages/python-pptx-parser
+fastapi>=0.110.0
+python-multipart>=0.0.9
+uvicorn[standard]>=0.29.0
